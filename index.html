@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurelia Residence – demonstracyjny projekt luksusowej inwestycji apartamentowej.">
+    <title>Aurelia Residence | Ponadczasowa elegancja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">
+            AURELIA
+            <span>RESIDENCE</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Otwórz menu"
+            aria-controls="menu"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="menu" id="menu">
+            <a href="#inwestycja">Inwestycja</a>
+            <a href="#apartamenty">Apartamenty</a>
+            <a href="#standard">Standard</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#kontakt" class="nav-button">Kontakt</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">WARSZAWA · KOLEKCJA PREMIUM</span>
+
+            <h1>Architektura.<br>Elegancja.<br><em>Wyjątkowość.</em></h1>
+
+            <p>Ekskluzywne apartamenty stworzone z myślą
+                o ponadczasowym stylu życia.</p>
+
+            <a href="#apartamenty" class="btn-gold">
+                Odkryj apartamenty →
+            </a>
+        </div>
+
+        <a href="#inwestycja" class="scroll-indicator">
+            ODKRYJ WIĘCEJ ↓
+        </a>
+    </header>
+
+    <section class="statistics">
+        <div>
+            <strong>24</strong>
+            <span>Ekskluzywne apartamenty</span>
+        </div>
+        <div>
+            <strong>48–180 m²</strong>
+            <span>Powierzchnia mieszkań</span>
+        </div>
+        <div>
+            <strong>6</strong>
+            <span>Pięter elegancji</span>
+        </div>
+        <div>
+            <strong>2028</strong>
+            <span>Planowane oddanie</span>
+        </div>
+    </section>
+
+    <section id="inwestycja" class="investment">
+        <div class="investment-image"></div>
+
+        <div class="investment-content">
+            <span class="eyebrow">01 / FILOZOFIA</span>
+
+            <h2>Więcej niż<br><em>adres.</em></h2>
+
+            <p>Aurelia Residence to wyjątkowa przestrzeń,
+                w której współczesna architektura spotyka
+                się z klasyczną elegancją.</p>
+
+            <p>Starannie dobrane materiały, przestronne
+                wnętrza i dopracowane detale tworzą
+                miejsce o niepowtarzalnym charakterze.</p>
+
+            <a href="#standard" class="text-link">
+                Poznaj nasz standard →
+            </a>
+        </div>
+    </section>
+
+    <section id="apartamenty" class="apartments">
+        <span class="eyebrow">02 / KOLEKCJA APARTAMENTÓW</span>
+
+        <h2>Przestrzeń dla <em>Ciebie.</em></h2>
+
+        <p>Odkryj kolekcję wyjątkowych apartamentów.</p>
+
+        <div class="filters">
+
+            <div class="filter">
+                <label for="rooms">Liczba pokoi</label>
+                <select id="rooms">
+                    <option value="all">Wszystkie</option>
+                    <option value="2">2 pokoje</option>
+                    <option value="3">3 pokoje</option>
+                    <option value="4">4 pokoje</option>
+                    <option value="5">5 pokoi</option>
+                </select>
+            </div>
+
+            <div class="filter">
+                <label for="price">Maksymalna cena</label>
+                <select id="price">
+                    <option value="all">Dowolna</option>
+                    <option value="1500000">1 500 000 zł</option>
+                    <option value="2500000">2 500 000 zł</option>
+                    <option value="4000000">4 000 000 zł</option>
+                </select>
+            </div>
+
+            <div class="filter">
+                <label for="sort">Sortowanie</label>
+                <select id="sort">
+                    <option value="default">Domyślne</option>
+                    <option value="asc">Cena rosnąco</option>
+                    <option value="desc">Cena malejąco</option>
+                </select>
+            </div>
+
+            <button id="reset-filters" class="btn-outline">
+                Wyczyść filtry
+            </button>
+        </div>
+
+        <p id="results-count" aria-live="polite">
+            Znaleziono apartamentów: 4
+        </p>
+
+        <div class="apartment-grid" id="apartment-grid">
+
+            <article class="apartment-card"
+                data-rooms="2" data-price="1290000">
+
+                <div class="apartment-image image-1">
+                    <span class="status">Dostępny</span>
+                </div>
+
+                <div class="apartment-content">
+                    <span class="eyebrow">APARTAMENT A01</span>
+                    <h3>The Classic</h3>
+
+                    <div class="apartment-details">
+                        <span>48 m²</span>
+                        <span>2 pokoje</span>
+                        <span>1 piętro</span>
+                    </div>
+
+                    <strong class="price">1 290 000 zł</strong>
+
+                    <button class="details-button"
+                        data-name="The Classic – A01">
+                        Zobacz apartament →
+                    </button>
+                </div>
+            </article>
+
+            <article class="apartment-card"
+                data-rooms="3" data-price="1890000">
+
+                <div class="apartment-image image-2">
+                    <span class="status">Dostępny</span>
+                </div>
+
+                <div class="apartment-content">
+                    <span class="eyebrow">APARTAMENT A02</span>
+                    <h3>The Signature</h3>
+
+                    <div class="apartment-details">
+                        <span>76 m²</span>
+                        <span>3 pokoje</span>
+                        <span>2 piętro</span>
+                    </div>
+
+                    <strong class="price">1 890 000 zł</strong>
+
+                    <button class="details-button"
+                        data-name="The Signature – A02">
+                        Zobacz apartament →
+                    </button>
+                </div>
+            </article>
+
+            <article class="apartment-card"
+                data-rooms="4" data-price="2790000">
+
+                <div class="apartment-image image-3">
+                    <span class="status">Dostępny</span>
+                </div>
+
+                <div class="apartment-content">
+                    <span class="eyebrow">APARTAMENT A03</span>
+                    <h3>The Grand</h3>
+
+                    <div class="apartment-details">
+                        <span>112 m²</span>
+                        <span>4 pokoje</span>
+                        <span>4 piętro</span>
+                    </div>
+
+                    <strong class="price">2 790 000 zł</strong>
+
+                    <button class="details-button"
+                        data-name="The Grand – A03">
+                        Zobacz apartament →
+                    </button>
+                </div>
+            </article>
+
+            <article class="apartment-card"
+                data-rooms="5" data-price="4990000">
+
+                <div class="apartment-image image-4">
+                    <span class="status">Dostępny</span>
+                </div>
+
+                <div class="apartment-content">
+                    <span class="eyebrow">PENTHOUSE P01</span>
+                    <h3>The Royal</h3>
+
+                    <div class="apartment-details">
+                        <span>180 m²</span>
+                        <span>5 pokoi</span>
+                        <span>6 piętro</span>
+                    </div>
+
+                    <strong class="price">4 990 000 zł</strong>
+
+                    <button class="details-button"
+                        data-name="The Royal – P01">
+                        Zobacz apartament →
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="no-results" hidden>
+            Nie znaleziono apartamentów spełniających kryteria.
+        </p>
+    </section>
+
+    <section id="standard" class="standard">
+
+        <span class="eyebrow">03 / BEZ KOMPROMISÓW</span>
+        <h2>Standard, który <em>wyróżnia.</em></h2>
+
+        <div class="standard-grid">
+
+            <article>
+                <span class="feature-number">01</span>
+                <h3>Concierge</h3>
+                <p>Indywidualna obsługa mieszkańców
+                    i komfort każdego dnia.</p>
+            </article>
+
+            <article>
+                <span class="feature-number">02</span>
+                <h3>Strefa wellness</h3>
+                <p>Prywatna przestrzeń relaksu
+                    dostępna dla mieszkańców.</p>
+            </article>
+
+            <article>
+                <span class="feature-number">03</span>
+                <h3>Smart Home</h3>
+                <p>Inteligentne rozwiązania
+                    zwiększające komfort mieszkania.</p>
+            </article>
+
+            <article>
+                <span class="feature-number">04</span>
+                <h3>Panoramiczne okna</h3>
+                <p>Naturalne światło i wyjątkowe
+                    widoki na miasto.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+        <span class="eyebrow">04 / INSPIRACJE</span>
+        <h2>Piękno tkwi <em>w detalach.</em></h2>
+
+        <div class="gallery-grid">
+            <button class="gallery-image gallery-1"
+                aria-label="Powiększ zdjęcie salonu"></button>
+
+            <button class="gallery-image gallery-2"
+                aria-label="Powiększ zdjęcie sypialni"></button>
+
+            <button class="gallery-image gallery-3"
+                aria-label="Powiększ zdjęcie wnętrza"></button>
+        </div>
+    </section>
+
+    <section id="kontakt" class="contact">
+
+        <div class="contact-content">
+            <span class="eyebrow">05 / KONTAKT</span>
+
+            <h2>Twój nowy<br><em>rozdział.</em></h2>
+
+            <p>Poznaj szczegóły inwestycji
+                i odkryj swój wymarzony apartament.</p>
+        </div>
+
+        <form id="contact-form">
+
+            <label for="name">Imię i nazwisko</label>
+            <input id="name" type="text"
+                placeholder="Imię i nazwisko" required>
+
+            <label for="email">Adres e-mail</label>
+            <input id="email" type="email"
+                placeholder="Adres e-mail" required>
+
+            <label for="phone">Numer telefonu</label>
+            <input id="phone" type="tel"
+                placeholder="Numer telefonu">
+
+            <label for="message">Wiadomość</label>
+            <textarea id="message"
+                placeholder="W czym możemy pomóc?"
+                rows="5" required></textarea>
+
+            <button type="submit" class="btn-gold">
+                Wyślij zapytanie →
+            </button>
+
+            <p class="form-info">
+                Formularz demonstracyjny.
+                Dane nie są wysyłane.
+            </p>
+
+            <p id="form-message" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            AURELIA RESIDENCE
+        </div>
+
+        <p>Ponadczasowa elegancja.</p>
+
+        <p>Projekt demonstracyjny fikcyjnej inwestycji.</p>
+
+        <p>© 2026 Aurelia Residence | JP-WebStudio</p>
+    </footer>
+
+    <dialog id="apartment-modal">
+        <button id="close-modal" aria-label="Zamknij">×</button>
+        <span class="eyebrow">KOLEKCJA PREMIUM</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-details"></p>
+        <p id="modal-price"></p>
+        <button id="ask-apartment" class="btn-gold">
+            Zapytaj o apartament →
+        </button>
+    </dialog>
+
+    <dialog id="gallery-modal">
+        <button id="close-gallery" aria-label="Zamknij">×</button>
+        <img id="gallery-preview" alt="Wnętrze apartamentu">
+    </dialog>
+
+    <button id="back-to-top" aria-label="Wróć na górę">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
